@@ -1,6 +1,5 @@
 # Welcome to the Campus Guidebook Web Application
-
-## The purpose of this app is to create a way for an administrator or moderator (clubs event coordinator) to create, edit, and view events. This web app also allows an administrator to review then approve, reject, or send the event back to the moderator for amendments needed for approval. The web app is here to support the mobile app. Through the mobile app a club member or any student may view an event and then click the event for more information in order to attend the event.
+The purpose of this app is to create a way for an administrator or moderator (clubs event coordinator) to create, edit, and view events. This web app also allows an administrator to review then approve, reject, or send the event back to the moderator for amendments needed for approval. The web app is here to support the mobile app. Through the mobile app a club member or any student may view an event and then click the event for more information in order to attend the event.
 
 ### Below are the User Stories to help understand what we want to accomplish for this project.
 
